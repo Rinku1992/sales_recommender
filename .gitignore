@@ -1,0 +1,21 @@
+# Ignore Mac system files
+.DS_Store
+
+# Other common ignores
+node_modules/
+dist/
+build/
+*.log
+*.pkl
+*.pickle
+data/
+*.xlsx
+*.pyc
+
+@".venv
+__pycache__/
+*.pyc
+logs/
+output/
+input_tiles/
+" | Out-File -FilePath .gitignore -Encoding utf8
